@@ -1,33 +1,36 @@
-#  SynthWave CRM Dashboard
-
-> Панель управления для бизнеса на Laravel 11 в стиле Synthwave
+# SynthWave CRM Dashboard
 
 [![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
 [![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
----
+> Панель управления для бизнеса на Laravel 11 в стиле Synthwave
 
 ## 📸 Скриншоты
 
 ### Дашборд
-![Dashboard](screenshots/dashboard.png)
+
+[![Dashboard](./screenshots/dashboard.png)](./screenshots/dashboard.png)
 *Главная панель со статистикой, заказами и активностью*
 
 ### Управление заказами
-![Orders](screenshots/orders.png)
+
+[![Orders](./screenshots/orders.png)](./screenshots/orders.png)
 *Таблица заказов с фильтрацией по статусам*
 
 ### Каталог товаров
-![Products](screenshots/products.png)
+
+[![Products](./screenshots/products.png)](./screenshots/products.png)
 *Управление товарами с ценами и остатками*
 
 ### Пользователи
-![Users](screenshots/users.png)
+
+[![Users](./screenshots/users.png)](./screenshots/users.png)
 *CRUD пользователей с ролевой системой*
 
 ### Авторизация
-![Login](screenshots/login.png)
+
+[![Login](./screenshots/login.png)](./screenshots/login.png)
 *Страница входа в стиле Synthwave*
 
 ---
@@ -39,8 +42,8 @@
 | 📊 **Дашборд** | Сводная статистика: пользователи, товары, заказы, выручка, конверсия |
 | 👥 **Пользователи** | Управление аккаунтами, роли (админ/менеджер/пользователь) |
 | 📦 **Товары** | Каталог с ценами, остатками, категориями, статусами |
-|  **Заказы** | Создание, отслеживание статусов, история изменений |
-|  **Аутентификация** | Вход/выход, запоминание сессии, защита роутов |
+| 🛒 **Заказы** | Создание, отслеживание статусов, история изменений |
+| 🔐 **Аутентификация** | Вход/выход, запоминание сессии, защита роутов |
 | 📝 **Активность** | Лог действий пользователей в системе |
 
 ---
@@ -87,9 +90,9 @@ php artisan serve
 
 | Роль | Email | Пароль |
 |------|-------|--------|
-|  Администратор | `admin@dashboard.ru` | `admin123` |
-| 📋 Менеджер | `ivan@dashboard.ru` | `user123` |
-| 👤 Пользователь | `maria@dashboard.ru` | `user123` |
+| Администратор | `admin@dashboard.ru` | `admin123` |
+| Менеджер | `ivan@dashboard.ru` | `user123` |
+| Пользователь | `maria@dashboard.ru` | `user123` |
 
 ---
 
@@ -146,4 +149,11 @@ php artisan serve
 
 ---
 
-> **Создатель:** [Nnnekita](https://github.com/Nnnekita)
+## 👤 Автор
+
+**Nnnekita**
+- GitHub: [@Nnnekita](https://github.com/Nnnekita)
+
+---
+
+© 2026 Nnnekita. Создано на Laravel 11.
